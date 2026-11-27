@@ -1,0 +1,72 @@
+[
+  {
+    "ticket_id": "TCK-001",
+    "title": "Impossible de se connecter au VPN",
+    "description": "Depuis ce matin, la connexion VPN échoue avec un message indiquant que les identifiants sont invalides.",
+    "requester": "Alice Martin",
+    "departement": "Informatique"
+  },
+  {
+    "ticket_id": "TCK-002",
+    "title": "Rapport Power BI inaccessible",
+    "description": "Le tableau de bord des ventes affiche une erreur de permissions pour plusieurs utilisateurs du service commercial.",
+    "requester": "Lucas Bernard",
+    "departement": "Commercial"
+  },
+  {
+    "ticket_id": "TCK-003",
+    "title": "Demande de nouvel ordinateur portable",
+    "description": "Mon ordinateur actuel redémarre de manière inattendue et ralentit fortement pendant les visioconférences.",
+    "requester": "Emma Petit",
+    "departement": "Ressources humaines"
+  },
+  {
+    "ticket_id": "TCK-004",
+    "title": "Erreur lors de la synchronisation Jira",
+    "description": "Les tickets créés dans Jira ne remontent plus dans le tableau de suivi depuis la dernière synchronisation nocturne.",
+    "requester": "Hugo Laurent",
+    "departement": "PMO"
+  },
+  {
+    "ticket_id": "TCK-005",
+    "title": "Accès refusé au dossier partagé",
+    "description": "Je ne peux plus ouvrir le dossier partagé de notre équipe alors que cet accès fonctionnait encore hier.",
+    "requester": "Chloé Moreau",
+    "departement": "Finance"
+  },
+  {
+    "ticket_id": "TCK-006",
+    "title": "Problème de réception des courriels",
+    "description": "Les messages envoyés par certains partenaires externes ne sont pas reçus dans ma boîte de réception professionnelle.",
+    "requester": "Nathan Dubois",
+    "departement": "Achats"
+  },
+  {
+    "ticket_id": "TCK-007",
+    "title": "Lenteur importante de la base de données",
+    "description": "Les requêtes sur la base de données des commandes prennent plusieurs minutes au lieu de quelques secondes.",
+    "requester": "Sarah Lefebvre",
+    "departement": "Data BI"
+  },
+  {
+    "ticket_id": "TCK-008",
+    "title": "Échec du chargement des données clients",
+    "description": "Le pipeline quotidien de chargement des données clients s’arrête avec une erreur de format sur un fichier source.",
+    "requester": "Adam Michel",
+    "departement": "Data Ingestion"
+  },
+  {
+    "ticket_id": "TCK-009",
+    "title": "Réinitialisation du mot de passe",
+    "description": "Je ne parviens plus à accéder à mon compte après plusieurs tentatives de connexion et souhaite réinitialiser mon mot de passe.",
+    "requester": "Inès Roux",
+    "departement": "Marketing"
+  },
+  {
+    "ticket_id": "TCK-010",
+    "title": "Application interne indisponible",
+    "description": "L application de gestion des demandes affiche une page blanche après authentification pour plusieurs collaborateurs.",
+    "requester": "Paul Girard",
+    "departement": "Opérations"
+  }
+]
